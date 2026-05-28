@@ -1,2 +1,3 @@
 [workspace]
+members = ["mpi-tasks"]
 resolver = "2"
